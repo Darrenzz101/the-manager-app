@@ -1,5 +1,8 @@
 # File: homework.py
 
+from secrets import choice
+
+
 class Homework:
     def __init__(self, name, due_date, minutes):
         self.name = name
@@ -30,4 +33,3 @@ class Physics(Homework):
 
     def display(self):
         print(f"Physics: {self.name} | Due: {self.due_date} | {self.minutes} mins | Memorize: {self.formulas}")
-
